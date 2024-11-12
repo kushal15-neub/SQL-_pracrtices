@@ -1,0 +1,5 @@
+
+select c.name as category_name,sum(p.amount) as amount
+from products p
+join categories c  on p.id_categories=c.id
+group by c.name;
