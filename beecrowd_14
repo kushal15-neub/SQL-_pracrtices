@@ -1,0 +1,5 @@
+select customers.name as name,rentals.rentals_date as rentals_date
+from customers
+join rentals on rentals.id_customers=customers.id
+WHERE rentals.rentals_date >= '2016-09-01' 
+AND rentals.rentals_date <='2016-09-30';
