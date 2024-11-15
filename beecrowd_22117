@@ -1,0 +1,4 @@
+     select g1.name as name ,g2.name as name
+    -> from g2
+    -> join g1 on g2.id_providers=g1.id
+    -> where g1.name='Ajax SA';
